@@ -1,4 +1,3 @@
-import utils.session
 import subprocess
 
 # Get a list of installed packages
